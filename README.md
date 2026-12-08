@@ -54,7 +54,7 @@ Three regression models were built and trained on identical training data:
 
 Each model is wrapped in a pipeline with two preprocessing branches:
 - **Numeric features:** median imputation for missing values
-- **Categorical features:** missing values handled as `unknown`, then encoded
+- **Categorical features:** missing values handled as `unknown`, then one hot encoded
 
 ## 5. Evaluation
 
