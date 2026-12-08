@@ -67,3 +67,11 @@ All three models were evaluated on the same held-out test set.
 ## Conclusion
 
 **Ridge regression is the recommended model** for this dealer: it balances accuracy on typical vehicles with stability against price outliers.
+
+New findings: never assume data is properly organized by the customer! During evaluation stage, we checked for factors driving price predictions and realized the vehicle model column has many vehicle financing options. In fact, many financing options directly impacting vehicle price prediction in a very strong negative way. This is reasonable, because when a dealer runs low down payment on selected vehicles, it typically indicating 2 things: first, that vehicle is being pushed off the lot, so there is likely heavy negotiation on the price. Second, these vehicles typically attract customers with low credit or less money to spend on a vehicle. 
+
+As a suggestion to the next step, the dealer should revise his dataset and break out financing options into a separate column, so we can redesign the model to properly consider vehicle attributes and customer attributes, as both could have big impact on a vehicle's price. 
+
+
+
+
