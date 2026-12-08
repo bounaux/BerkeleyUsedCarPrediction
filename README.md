@@ -6,9 +6,6 @@ A machine learning exercise that predicts used car prices from a dealership's hi
 
 This project walks through the **CRISP-DM** (Cross-Industry Standard Process for Data Mining) framework end to end. Using a used car dealer's historical vehicle data, we train and evaluate several regression models to predict vehicle prices.
 
-<!-- Update the path below to match the diagram's location in this repo -->
-![CRISP-DM process diagram](images/crisp-dm.png)
-
 ## Getting Started
 
 1. **Unzip the data.** The raw CSV exceeds GitHub's file size limit, so it is stored as a zip file in this repo. Unzip it before running the notebook.
