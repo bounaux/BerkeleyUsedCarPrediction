@@ -4,6 +4,8 @@ ML exercise using Berkely used car data sets
 ## Intro
 This project demonstrates the CRISP-DM framework using a dataset from a used car dealership. We use this dataset to train and evaluate ML models to predict vehicle prices for the dealer. CRISP-DM framework has the following steps:
 
+## CRISP-DM Model
+
 1. Business Understanding
 We understand the needs for the dealer to predict a vehicle's price, ideally it's as close as possible to the vehicle's true price. The dealer has access to some historical vehicle attributes data we use to train and evaluate our models.
 
